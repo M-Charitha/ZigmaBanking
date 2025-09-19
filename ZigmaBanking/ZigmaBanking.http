@@ -1,0 +1,6 @@
+@ZigmaBanking_HostAddress = http://localhost:5230
+
+GET {{ZigmaBanking_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
